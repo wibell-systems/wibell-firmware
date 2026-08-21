@@ -7,7 +7,7 @@ on the device's own web page. There is no automatic update.
 Each release carries a firmware image and a version file for every device type.
 Devices fetch through the stable latest-release URLs.
 
-Firmware images are encrypted and will only run on genuine WiBell hardware.
+Firmware images are built for, and verified against, genuine WiBell hardware; a device will not install an image made for a different product.
 
 ---
 
